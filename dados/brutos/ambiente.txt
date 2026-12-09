@@ -1,0 +1,8 @@
+v24.19.0
+puppeteer 23.11.1 cheerio 1.0.0
+Google Chrome 157.0.8103.80 
+ProductName:		macOS
+ProductVersion:		26.5.1
+BuildVersion:		25F80
+Apple M5
+17179869184

@@ -1,0 +1,20 @@
+1 kabum 200 gab 499 bruto 499 server_side
+2 kabum 200 gab 502.99 bruto 502.99 server_side
+3 kabum 200 gab 1264.8 bruto 1264.8 server_side
+4 kabum 200 gab 2409.99 bruto 2409.99 server_side
+5 kabum 200 gab 24.99 bruto 24.99 server_side
+6 kabum 200 gab 339.99 bruto 339.99 server_side
+7 kabum 200 gab 1249.99 bruto 1249.99 server_side
+8 kabum 200 gab 2199.99 bruto 2199.99 server_side
+9 kabum 200 gab 1072.99 bruto 1072.99 server_side
+10 kabum 200 gab 525.6 bruto 525.6 server_side
+file:///.../mceq-experimento/node_modules/puppeteer-core/lib/esm/puppeteer/util/assert.js:15
+        throw new Error(message);
+              ^
+
+Error: Protocol error: Connection closed. Most likely the page has been closed.
+    at assert (file:///.../mceq-experimento/node_modules/puppeteer-core/lib/esm/puppeteer/util/assert.js:15:15)
+    at CdpPage.close (file:///.../mceq-experimento/node_modules/puppeteer-core/lib/esm/puppeteer/cdp/Page.js:835:13)
+    at async file:///.../mceq-experimento/triagem.mjs:31:3
+
+Node.js v24.19.0
