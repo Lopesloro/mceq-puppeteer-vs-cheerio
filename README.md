@@ -60,6 +60,8 @@ Dicionário de `medicoes.csv` (uma linha por tentativa):
 ```
 coleta/            scripts Node.js da coleta (etapas 1 a 4) e package.json
 dados/brutos/      quadro amostral, triagem, amostra e medições, como saíram da coleta
+                   (exceção: nos arquivos .log, o caminho local da máquina foi trocado por
+                   "file:///.../" por privacidade; nenhum valor medido foi alterado)
 dados/limpos/      gerado por analise.py: diferenças por URL e resultados dos testes
 figuras/           gerado pelos scripts de análise
 evidencias/        prints de tela da triagem (gabarito de cada URL)
