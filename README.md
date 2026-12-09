@@ -2,7 +2,7 @@
 
 Repositório do trabalho final da disciplina 12576 – Métodos de Computação Experimental e Quantitativa (PUC-Campinas, 2º semestre de 2026).
 
-Equipe: Gabriel Lopes Londe Rodrigues, Matheus Roçafa e João Vitor do Amaral.
+Equipe: Gabriel Lopes Londe Rodrigues e Matheus Roçafa.
 
 ## Pergunta de pesquisa
 
