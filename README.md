@@ -4,6 +4,8 @@ Repositório do trabalho final da disciplina 12576 – Métodos de Computação 
 
 Equipe: Gabriel Lopes Londe Rodrigues e Matheus Roçafa.
 
+Vídeo de apresentação (YouTube, não listado): https://youtu.be/AgOEgxwFAZU
+
 ## Pergunta de pesquisa
 
 Em páginas de produto de e-commerce brasileiro de hardware, o uso de browser headless (Puppeteer) aumenta a taxa de extração bem-sucedida do preço em comparação com a requisição HTTP com parsing estático (Cheerio)?
